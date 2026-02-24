@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My CALCULATOR APP</string>
+    <string name="result_text">Result: %1$s</string>
+    <string name="division_by_zero_error">Error: Division by zero</string>
+    <string name="clear_button_text">C</string>
+    <string name="result_initial_text">Result: </string>
+</resources>

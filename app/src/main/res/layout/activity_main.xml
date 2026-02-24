@@ -11,8 +11,9 @@
         android:id="@+id/num1"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:hint="Enter first number"
+        android:hint="@string/enter_first_number"
         android:inputType="numberDecimal"
+        android:autofillHints="number"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
@@ -22,8 +23,9 @@
         android:id="@+id/num2"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:hint="Enter second number"
+        android:hint="@string/enter_second_number"
         android:inputType="numberDecimal"
+        android:autofillHints="number"
         app:layout_constraintTop_toBottomOf="@id/num1"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -34,7 +36,7 @@
         android:id="@+id/result"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Result: "
+        android:text="@string/result_initial_text"
         android:textSize="18sp"
         app:layout_constraintTop_toBottomOf="@id/num2"
         app:layout_constraintStart_toStartOf="parent"
@@ -50,36 +52,42 @@
         app:layout_constraintTop_toBottomOf="@id/result"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="24dp">
+        android:layout_marginTop="24dp"
+        style="?android:attr/buttonBarStyle">
 
         <Button
             android:id="@+id/addButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="+" />
+            android:text="@string/add_button_text"
+            style="?android:attr/buttonBarButtonStyle" />
 
         <Button
             android:id="@+id/subButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="-" />
+            android:text="@string/sub_button_text"
+            style="?android:attr/buttonBarButtonStyle" />
 
         <Button
             android:id="@+id/mulButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="×" />
+            android:text="@string/mul_button_text"
+            style="?android:attr/buttonBarButtonStyle" />
 
         <Button
             android:id="@+id/divButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="÷" />
+            android:text="@string/div_button_text"
+            style="?android:attr/buttonBarButtonStyle" />
 
         <Button
             android:id="@+id/clearButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="C" />
+            android:text="@string/clear_button_text"
+            style="?android:attr/buttonBarButtonStyle" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
